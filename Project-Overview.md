@@ -22,6 +22,10 @@ We'll be using 2 devices. A BeagleBone Black which will serve as the dock, inter
 * Interfacing and I2C ( LCD Display ) device with an Embedded Linux Board.
 * Interfacing buttons using GPIO.
 
+## System Block Diagram
+
+![System Block Diagram](./Photos/System.png)
+
 # Target Build System
 
 * We will be using Buildroot as out target build system.
