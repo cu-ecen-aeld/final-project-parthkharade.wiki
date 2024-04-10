@@ -24,7 +24,7 @@ We'll be using 2 devices. A BeagleBone Black which will serve as the dock, inter
 
 ## System Block Diagram
 
-![System Block Diagram](./Photos/System.png)
+![System Block Diagram](./Photos/System.jpg)
 
 # Target Build System
 
