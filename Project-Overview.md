@@ -61,6 +61,7 @@ We'll be using 2 devices. A BeagleBone Black which will serve as the dock, inter
 
 * Parth Kharade 
   * Raspberry Pi Buildroot Bringup
+  * GPIO Interface
   * Fetching data from the Spotify App using curl requests. Parsing using cJSON.
   * Socket Client 
 
@@ -71,3 +72,4 @@ We'll be using 2 devices. A BeagleBone Black which will serve as the dock, inter
   * Integrating an E-Ink Display into the Dock, to display album art in monochrome. I want to expand on this project which I made for [ECEN-5613](https://github.com/parthkharade/Eink-DeskClock)
 
 # Schedule Page
+## [Schedule Page](https://github.com/users/parthkharade/projects/1/views/1)
