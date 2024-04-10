@@ -68,5 +68,6 @@ We'll be using 2 devices. A BeagleBone Black which will serve as the dock, inter
 * Pranjal Gupta
   * Parallel LCD interface using GPIO.
 * Parth Kharade
-  * Integrating an E-Ink Display into the Dock, to display album art in monochrome. I want to expand on this project which I made for ECEN 
+  * Integrating an E-Ink Display into the Dock, to display album art in monochrome. I want to expand on this project which I made for [ECEN-5613](https://github.com/parthkharade/Eink-DeskClock)
+
 # Schedule Page
