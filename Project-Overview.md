@@ -55,6 +55,10 @@ We'll be using 2 devices. A BeagleBone Black which will serve as the dock, inter
 # Shared Material
 
 # Source Code Organization
+[Raspberry Pi Buildroot](https://github.com/cu-ecen-aeld/final-project-parthkharade)
+[Beaglebone Buildroot](https://github.com/cu-ecen-aeld/final-project-pranjalgupta1901)
+[Raspberry Pi Application Code](https://github.com/parthkharade/ECEN-5713-FinalProject)
+
 
 # Group Overview
 * Pranjal Gupta
