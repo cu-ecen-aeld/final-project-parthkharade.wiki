@@ -41,6 +41,7 @@ We'll be using 2 devices. A BeagleBone Black which will serve as the dock, inter
 
 * [CJSON Library to parse JSON in C](https://github.com/DaveGamble/cJSON?tab=readme-ov-file#example)   
 * [Spotify API Reference](https://developer.spotify.com/documentation/web-api)
+* [Buildroot] (https://buildroot.org/)
 
 # Previously Discussed Content
 
