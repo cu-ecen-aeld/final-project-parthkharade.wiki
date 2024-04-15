@@ -53,6 +53,7 @@ We'll be using 2 devices. A BeagleBone Black which will serve as the dock, inter
 * Button interface using GPIO.
 
 # Shared Material
+None. Will update when required.
 
 # Source Code Organization
 [Raspberry Pi Buildroot](https://github.com/cu-ecen-aeld/final-project-parthkharade)   
