@@ -58,13 +58,13 @@ None. Will update when required.
 
 # Source Code Organization
 [Raspberry Pi Buildroot](https://github.com/cu-ecen-aeld/final-project-parthkharade)   
-[Beaglebone Buildroot](https://github.com/cu-ecen-aeld/final-project-pranjalgupta1901)   
+[Raspberry Pi 3B Buildroot](https://github.com/cu-ecen-aeld/final-project-pranjalgupta1901)   
 [Raspberry Pi Application Code](https://github.com/parthkharade/ECEN-5713-FinalProject)
-
+[Raspberry Pi 3B Application Code](https://github.com/pranjalgupta1901/ECEN-5713-Final-Project)
 
 # Group Overview
 * Pranjal Gupta
-  * BeagleBone Buildroot bringup.
+  * Raspberry Pi 3B Buildroot bringup.
   * LCD Interface
   * GPIO Interface
   * Socket Server
