@@ -2,18 +2,18 @@
 
 The objective of the project is to develop a Spotify Dock.
 
-We'll be using 2 devices. A BeagleBone Black which will serve as the dock, interfacing with and LCD display and buttons for user interface, and a Raspberry Pi 3B which will fetch data using Spotify APIs. The 2 devices will communicate using sockets to exchange data and command.
+We'll be using 2 devices. A Raspberry Pi 3B which will serve as the dock, interfacing with and LCD display and buttons for user interface, and another Raspberry Pi 3B which will fetch data using Spotify APIs. The 2 devices will communicate using sockets to exchange data and command.
 
-## BeagleBone Black.
+## Raspberry Pi 3B
 * Acts as a socket server and accepts incoming data ( _data fetched from the Spotify API_ ).
 * Acts as a socket client and sends user commands( _issued by pressing buttons_ ) to the Raspberry Pi.
-* Displays the data on the 16x4 LCD display using I2C.
+* Displays the data on the 20x4 LCD display using I2C.
 * Interfaces with the buttons using GPIO.
 
 ## Raspberry Pi 3B
 * Fetches data from the Spotify database about the content being currently streamed.
 * Parses the data using cJSON.
-* Send data over the socket to the BeagleBone Black.
+* Send data over the socket to the other Raspberry Pi 3B.
 
 # Learning Objectives
 * Building and flashing a custom Linux Image for actual Hardware. 
@@ -35,7 +35,7 @@ We'll be using 2 devices. A BeagleBone Black which will serve as the dock, inter
 * Raspberry 3B ( Self Sourced )
 
 # Other Hardware
-* 16 x 4 LCD Display ( Self Sourced )
+* 20 x 4 LCD Display ( Self Sourced )
 
 # Open Source Projects Used
 
