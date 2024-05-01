@@ -10,15 +10,14 @@ We'll be using 2 devices. A Raspberry Pi 3B which will serve as the dock, interf
 * Displays the data on the 20x4 LCD display using I2C.
 * Interfaces with the buttons using GPIO.
 
-## Raspberry Pi 3B
+## Raspberry Pi 4B
 * Fetches data from the Spotify database about the content being currently streamed.
-* Parses the data using cJSON.
+* Parses the data using jQuery.
 * Send data over the socket to the other Raspberry Pi 3B.
 
 # Learning Objectives
 * Building and flashing a custom Linux Image for actual Hardware. 
 * Learn how to use public APIs to fetch data.
-* cJSON library.
 * Interfacing and I2C ( LCD Display ) device with an Embedded Linux Board.
 * Interfacing buttons using GPIO.
 
@@ -31,17 +30,17 @@ We'll be using 2 devices. A Raspberry Pi 3B which will serve as the dock, interf
 * We will be using Buildroot as out target build system.
 
 # Hardware Platform
-* BeagleBone Black ( Loaned from EE Store )
-* Raspberry 3B ( Self Sourced )
+* Raspberry Pi 3B ( Loaned from EE Store )
+* Raspberry Pi 4B ( self sourced )
 
 # Other Hardware
 * 20 x 4 LCD Display ( Self Sourced )
 
 # Open Source Projects Used
-
-* [CJSON Library to parse JSON in C](https://github.com/DaveGamble/cJSON?tab=readme-ov-file#example)   
+* [jQuery](https://jquery.com/)
 * [Spotify API Reference](https://developer.spotify.com/documentation/web-api)
 * [Buildroot](https://buildroot.org/)
+* [cURL](https://curl.se/)
 
 # Previously Discussed Content
 
@@ -57,9 +56,8 @@ We'll be using 2 devices. A Raspberry Pi 3B which will serve as the dock, interf
 None. Will update when required.
 
 # Source Code Organization
-[Raspberry Pi Buildroot](https://github.com/cu-ecen-aeld/final-project-parthkharade)   
+[Raspberry Pi 4B](https://github.com/cu-ecen-aeld/final-project-parthkharade)   
 [Raspberry Pi 3B Buildroot](https://github.com/cu-ecen-aeld/final-project-pranjalgupta1901)   
-[Raspberry Pi Application Code](https://github.com/parthkharade/ECEN-5713-FinalProject)
 [Raspberry Pi 3B Application Code](https://github.com/pranjalgupta1901/ECEN-5713-Final-Project)
 
 # Group Overview
@@ -72,7 +70,7 @@ None. Will update when required.
 * Parth Kharade 
   * Raspberry Pi Buildroot Bringup
   * GPIO Interface
-  * Fetching data from the Spotify App using curl requests. Parsing using cJSON.
+  * Fetching data from the Spotify App using curl requests. Parsing using jQuery.
   * Socket Client 
 
 ## Stretch Goals
