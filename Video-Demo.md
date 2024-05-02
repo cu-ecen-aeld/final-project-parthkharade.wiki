@@ -1,6 +1,3 @@
-Video Demo
-
-
 This page provides an overview of my (Parth's) contribution to the final project for the course ECEN-5713 in the Spring 24 semester. The page also gives a brief outline of the challenges faced and learning outcomes of the project.
 
 # Demo Video Outline
