@@ -24,6 +24,7 @@ We'll be using 2 devices. A Raspberry Pi 3B which will serve as the dock, interf
 ## System Block Diagram
 
 ![System Block Diagram](https://github.com/cu-ecen-aeld/final-project-parthkharade/blob/master/Photos/System.jpg)
+![System Block Diagram Updated](https://github.com/cu-ecen-aeld/final-project-parthkharade/blob/master/Photos/SystemUpdated.jpg)
 
 # Target Build System
 
