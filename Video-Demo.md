@@ -26,4 +26,4 @@ This page provides an overview of my (Parth's) contribution to the final project
 
 * Using Linux utilities (netcat) to implement simple socket connections.
 
-* API Tokens authorization and access flow. 
+* Understanding how to issue API requests to web servers using access tokens.
