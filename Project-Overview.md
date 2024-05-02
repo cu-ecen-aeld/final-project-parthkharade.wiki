@@ -2,7 +2,7 @@
 
 The objective of the project is to develop a Spotify Dock.
 
-We'll be using 2 devices. A Raspberry Pi 3B which will serve as the dock, interfacing with and LCD display and buttons for user interface, and another Raspberry Pi 3B which will fetch data using Spotify APIs. The 2 devices will communicate using sockets to exchange data and command.
+We'll be using 2 devices. A Raspberry Pi 3B which will serve as the dock, interfacing with and LCD display and buttons for user interface, and a Raspberry Pi 4B which will fetch data using Spotify APIs. The 2 devices will communicate using sockets to exchange data and command.
 
 ## Raspberry Pi 3B
 * Acts as a socket server and accepts incoming data ( _data fetched from the Spotify API_ ).
