@@ -12,7 +12,7 @@ This page provides an overview of my (Parth's) contribution to the final project
 
 * I had trouble getting the WiFi auto-connect to to work with my RaspberryPi. I noticed that the brcmfmac driver was not getting loaded despite the correct startup scripts in /etc/init.d. Changing Buildroot to 2024.04 from 2022.04 seemed to solve this problem but I am yet to determine the root cause.
 
-* The web API interface was an entirely new thing for me. Understanding how authorization workflows and access tokens work. Then using this knowledge to write functional scripts was fun and challenging.
+* The web API interface was an entirely new thing for me. Understanding how authorization workflows and access tokens work and then using this knowledge to write functional scripts was fun and challenging.
 
 * I always tested scripts on my host machine first before running them on an RPi. However this had it's own pitfall. My host machine usually had all the dependencies required for a command to execute already setup. For example curl requires openssl to be installed to issue requests to https servers. This had to be enabled separately in the Buildroot configuration.
 
