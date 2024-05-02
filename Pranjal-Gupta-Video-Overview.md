@@ -1,6 +1,4 @@
-# Pranjal Gupta Final Project Video
-
-## Overview
+# Overview
 This page provides an overview of my contribution in the final project(Spotify Dock) for the course Advanced Embedded Software Development(AESD) in Spring 2024. This page also contains the challenges faced and learning outcomes.
 
 ## Video Outline
