@@ -6,7 +6,7 @@ This page provides an overview of my (Parth's) contribution to the final project
 * System Overview
 * Approach and Explanation of Code written.
 * Functional Demo.
-* Link to Video.
+* [Link to Video.](https://drive.google.com/file/d/1lO4_TK8IJl1dublcPhqdAnHH-vF7KVbO/view?usp=sharing)
 
 # Challenges Faced
 
