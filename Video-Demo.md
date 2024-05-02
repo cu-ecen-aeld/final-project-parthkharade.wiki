@@ -16,6 +16,8 @@ This page provides an overview of my (Parth's) contribution to the final project
 
 * I always tested scripts on my host machine first before running them on an RPi. However this had it's own pitfall. My host machine usually had all the dependencies required for a command to execute already setup. For example curl requires openssl to be installed to issue requests to https servers. This had to be enabled separately in the Buildroot configuration.
 
+* For some reason curl POST requests don't work when issue them from my RaspberryPi. I am yet to figure out what is causing this issue.
+
 # Major Learnings
 
 * Understood the boot-up flow and custom image build process for an actual piece of hardware.
