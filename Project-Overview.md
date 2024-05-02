@@ -82,3 +82,7 @@ None. Will update when required.
 
 # Schedule Page
 ## [Schedule Page](https://github.com/users/parthkharade/projects/1/views/1)
+
+# Student Video Demos
+* [Pranjal Gupta Final Project Video](https://github.com/cu-ecen-aeld/final-project-parthkharade/wiki/Pranjal-Gupta's-Final-Project-Video)
+* [Parth Kharade Final Project Video](https://github.com/cu-ecen-aeld/final-project-parthkharade/wiki/Video-Demo-Parth-Kharade)
