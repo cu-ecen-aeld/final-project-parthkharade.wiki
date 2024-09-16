@@ -1,6 +1,6 @@
 # Overview
 
-The objective of the project is to develop a Spotify Dock.
+The objective of the project is to develop a Spotify Dock a device capable of displaying and controlling live Spotify playback.
 
 We'll be using 2 devices. A Raspberry Pi 3B which will serve as the dock, interfacing with and LCD display and buttons for user interface, and a Raspberry Pi 4B which will fetch data using Spotify APIs. The 2 devices will communicate using sockets to exchange data and command.
 
